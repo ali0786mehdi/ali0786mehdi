@@ -1,55 +1,17 @@
 # Ali Mehdi Mirza
-**Backend-Focused Software Engineering Student | Open Source Contributor**
 
-Building backend systems with a focus on clean architecture, real-time infrastructure, and scalable auth design. Currently deepening algorithmic problem-solving through structured, pattern-based practice.
+I'm a Computer Engineering student at Vidyalankar Institute of Technology, Mumbai (B.E., 2024–2028). I’m looking for an AI/ML engineering internship where I can train models, design evaluation experiments, and investigate why a model fails.
 
-[Portfolio](https://alimehdiport.netlify.app) • [LinkedIn](#) • [LeetCode](https://leetcode.com/Ali_mehdi_mirza/)
+## Selected machine learning work
 
----
+| Project | Engineering question | Where to start |
+| --- | --- | --- |
+| [Traffic forecasting under sensor failure](https://github.com/ali0786mehdi/robustness-in-spatio-temporal-gnn-traffic-forecasting) | How do STGCN and DCRNN compare with temporal and statistical baselines when traffic sensors lose readings? | [Training code](https://github.com/ali0786mehdi/robustness-in-spatio-temporal-gnn-traffic-forecasting/blob/main/run_gnn.py) · [Recorded metrics on METR-LA and PEMS-BAY](https://github.com/ali0786mehdi/robustness-in-spatio-temporal-gnn-traffic-forecasting/tree/main/results/metrics) |
+| [Traffic signal control with reinforcement learning](https://github.com/ali0786mehdi/Intelligent-Traffic-Signal-Controller) | How can a signal controller learn a policy in SUMO, and how does it compare with fixed-time and actuated controllers? | [DQN implementation](https://github.com/ali0786mehdi/Intelligent-Traffic-Signal-Controller/blob/main/agent/dqn.py) · [Evaluation code](https://github.com/ali0786mehdi/Intelligent-Traffic-Signal-Controller/blob/main/evaluate.py) |
+| [Character-level GPT in PyTorch](https://github.com/ali0786mehdi/neetcode-gpt) | How do causal attention, token embeddings, and next-token prediction fit together in a small language model? | [Model implementation](https://github.com/ali0786mehdi/neetcode-gpt/blob/main/model/gpt.py) · [Training loop](https://github.com/ali0786mehdi/neetcode-gpt/blob/main/train.py) |
 
-## 🚀 Engineering Impact & Open Source
+## Software engineering
 
-### FOSSASIA Visdom — Open Source Contribution
-*   Submitted a GSoC '26 proposal for Visdom (not selected); continued contributing to the project independently.
-*   Designed a backend schema and collaboration approach for handling concurrent socket connections and client-state synchronization.
+I also build the services around applications. [AuthForge](https://github.com/ali0786mehdi/Authforge) covers authentication with Node.js, PostgreSQL, Prisma, and Redis. My open-source work includes spaced repetition for [Algo-Infinity-Verse](https://github.com/ali0786mehdi/Algo-Infinity-Verse) and contributions to AI-Agent-Automation during Social Summer of Code.
 
-### Social Summer of Code (SSoC '26)
-*   **Algo-Infinity-Verse:** Implemented an SM-2 spaced repetition algorithm for an interactive DSA learning platform. Integrated a custom edge-case generator using the Piston API.
-*   **AI-Agent-Automation:** Contributed core features and resolved high-priority bugs through the project's GitHub PR review workflow.
-
----
-
-## 🛠️ Selected Projects
-
-### AuthForge | *Node.js, PostgreSQL, Prisma, Redis*
-A production-grade authentication & authorization API.
-*   **Architecture:** Modular middleware design with a singleton Prisma client to optimize connection pooling.
-*   **Security:** JWT access/refresh token rotation, role-based access control (RBAC), and rate-limiting to mitigate brute-force attacks.
-
-### Nexora | *Node.js, TypeScript, Socket.io, PostgreSQL, MongoDB, Redis*
-A real-time chat platform built to explore backend scaling under real constraints. *(In progress — auth, real-time messaging, and Redis-based scaling complete.)*
-*   **Architecture:** JWT-based auth with access/refresh rotation; PostgreSQL (via Prisma) for relational data (users, channels), MongoDB for high-volume message storage.
-*   **Scaling:** Redis Pub/Sub adapter for Socket.io, enabling real-time delivery — channel messages, DMs, presence, typing indicators — across multiple server instances instead of a single process.
-
-### PashuNet-AI | *Python, TensorFlow, React*
-An end-to-end machine learning pipeline for real-time image classification.
-*   **System:** Image preprocessing pipeline serving a React frontend via a Python backend, reducing inference latency.
-
-### AI Study Planner | *TypeScript, Gemini API*
-A customized study planner to learn any topic within a set time frame.
-*   **Engineering:** Generates adaptive learning schedules based on user goals, deadlines, available study time, and progress.
-
----
-
-## 💻 Technical Arsenal
-*   **Languages:** TypeScript, JavaScript, Python, C++
-*   **Backend:** Node.js, Express, Socket.io
-*   **Databases:** PostgreSQL, MongoDB, Prisma ORM, Redis
-*   **Infrastructure:** Docker, Git, CI/CD, Vercel, Railway
-
----
-
-## 📈 Algorithmic Problem Solving
-Building DSA fluency through structured, pattern-based practice — recognizing and applying core patterns (two pointers, sliding window, dynamic programming, graph traversal) rather than memorizing individual problems.
-*   Actively solving on [LeetCode](https://leetcode.com/Ali_mehdi_mirza/).
-*   Focused on turning pattern recognition into clean, interview-ready solutions under time constraints.
+[Portfolio](https://alimehdiport.netlify.app) · [LinkedIn](https://www.linkedin.com/in/ali-mehdi-mirza-2ba8a624b/) · [LeetCode](https://leetcode.com/Ali_mehdi_mirza/)

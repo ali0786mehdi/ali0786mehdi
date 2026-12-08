@@ -1,6 +1,8 @@
 # Ali Mehdi Mirza
 
-I'm a Computer Engineering student at Vidyalankar Institute of Technology, Mumbai (B.E., 2024–2028). I’m looking for an AI/ML engineering internship where I can train models, design evaluation experiments, and investigate why a model fails.
+What happens to a traffic forecast when the sensors go quiet? In research I co-authored, we compared seven models on highway data from Los Angeles and the Bay Area, then tested what happened when individual readings disappeared or groups of sensors failed. [Read the paper](https://doi.org/10.51244/IJRSI.2026.1307000373)
+
+I’m based in Mumbai and looking for an AI/ML engineering internship focused on model training and evaluation.
 
 ## Selected machine learning work
 
@@ -11,6 +13,8 @@ I'm a Computer Engineering student at Vidyalankar Institute of Technology, Mumba
 | [Character-level GPT in PyTorch](https://github.com/ali0786mehdi/neetcode-gpt) | How do causal attention, token embeddings, and next-token prediction fit together in a small language model? | [Model implementation](https://github.com/ali0786mehdi/neetcode-gpt/blob/main/model/gpt.py) · [Training loop](https://github.com/ali0786mehdi/neetcode-gpt/blob/main/train.py) |
 
 ## Software engineering
+
+I maintain [OpenFlow](https://github.com/ali0786mehdi/OpenFlow), a placement-practice platform selected for Winter of Code Social. As project admin, I break work into issues that first-time contributors can pick up. [Try a timed mock](https://open-flow-sable.vercel.app/mock) · [Contributor guide](https://github.com/ali0786mehdi/OpenFlow/blob/main/CONTRIBUTING.md)
 
 I also build the services around applications. [AuthForge](https://github.com/ali0786mehdi/Authforge) covers authentication with Node.js, PostgreSQL, Prisma, and Redis. My open-source work includes spaced repetition for [Algo-Infinity-Verse](https://github.com/ali0786mehdi/Algo-Infinity-Verse) and contributions to AI-Agent-Automation during Social Summer of Code.
 

@@ -1,27 +1,25 @@
 # Ali Mehdi Mirza
 
-**Computer Engineering Student · Software Developer · Open-Source Maintainer**
+I build backend systems and maintain OpenFlow, an open-source platform for campus placement preparation. I'm a third-year Computer Engineering student at Vidyalankar Institute of Technology, Mumbai, and I'm open to software engineering and applied ML internships in 2027.
 
-Third-year student at Vidyalankar Institute of Technology, Mumbai (2024–2028). Building backend systems, developer tools and applied machine learning projects. Open to software engineering and ML internships in 2027.
+[Portfolio](https://alimehdiport.netlify.app) · [LinkedIn](https://www.linkedin.com/in/ali-mehdi-mirza-2ba8a624b/) · [LeetCode](https://leetcode.com/u/Ali_mehdi_mirza/)
 
-[Portfolio](https://alimehdiport.netlify.app) · [LinkedIn](https://www.linkedin.com/in/ali-mehdi-mirza-2ba8a624b/) · [LeetCode](https://leetcode.com/Ali_mehdi_mirza/)
+## OpenFlow
 
-## Selected projects
+Practise data structures and algorithms, aptitude, and computer science fundamentals. Try an eight-minute mock interview-prep quiz without signing in. As project admin for Winter of Code Social, I scope issues, onboard contributors and review pull requests.
 
-| Project | What I built or contributed |
+[Try an eight-minute mock](https://open-flow-sable.vercel.app/mock) · [See the code](https://github.com/ali0786mehdi/OpenFlow) · [Contribute to OpenFlow](https://github.com/ali0786mehdi/OpenFlow/blob/main/CONTRIBUTING.md)
+
+## Backend projects
+
+| Project | What to look at |
 | --- | --- |
-| **[OpenFlow](https://github.com/ali0786mehdi/OpenFlow)** · [Live](https://open-flow-sable.vercel.app/) | Open-source interview preparation platform with 50 exercises, structured learning tracks and personalized progress. Project admin and maintainer, managing contributor onboarding and code review. |
-| **[AuthForge](https://github.com/ali0786mehdi/Authforge)** | Authentication service with JWT refresh rotation, RBAC and Redis-backed sessions. |
-| **[Traffic Forecasting Research](https://github.com/ali0786mehdi/robustness-in-spatio-temporal-gnn-traffic-forecasting)** | Evaluated seven forecasting models across METR-LA and PEMS-BAY under sensor failure. |
-| **[Intelligent Traffic Signal Controller](https://github.com/ali0786mehdi/Intelligent-Traffic-Signal-Controller)** | Deep reinforcement learning for traffic signal control, evaluated against fixed-time and actuated baselines in SUMO. |
+| [AuthForge](https://github.com/ali0786mehdi/Authforge) | TypeScript authentication service with rotating refresh tokens, organization roles and Redis-backed rate limits. [OpenAPI contract](https://github.com/ali0786mehdi/Authforge/blob/main/docs/openapi.json) |
+| [Nexora](https://github.com/ali0786mehdi/Nexora) | Real-time team chat with Socket.IO, public channels and private conversations. [Two-instance message delivery and recovery check](https://github.com/ali0786mehdi/Nexora/blob/main/test/operations/recovery.mjs) |
 
-## Research & open source
+## Applied machine learning
 
-- **Published research:** Co-authored a study on the robustness of traffic forecasting models under sensor degradation. [Read the paper](https://doi.org/10.51244/IJRSI.2026.1307000373).
-- **Open source:** Project admin at OpenFlow; contributor to [Algo-Infinity-Verse](https://github.com/ali0786mehdi/Algo-Infinity-Verse) and [AI-Agent-Automation](https://github.com/ali0786mehdi/ai-agent-automation) through open-source programs.
+- [Traffic forecasting under sensor failure](https://github.com/ali0786mehdi/robustness-in-spatio-temporal-gnn-traffic-forecasting) compares seven models across METR-LA and PEMS-BAY. [Read the published paper](https://doi.org/10.51244/IJRSI.2026.1307000373).
+- [Traffic signal control](https://github.com/ali0786mehdi/Intelligent-Traffic-Signal-Controller) compares a deep reinforcement learning controller with fixed-time and actuated baselines in SUMO. [Evaluation report](https://github.com/ali0786mehdi/Intelligent-Traffic-Signal-Controller/blob/main/REPORT.md).
 
-## Technical stack
-
-**Languages:** TypeScript · JavaScript · Python · SQL  
-**Development:** Node.js · Express · React · Next.js · PostgreSQL · Redis · Prisma  
-**ML & tooling:** PyTorch · Docker · GitHub Actions · Automated testing
+I also contributed to [Algo-Infinity-Verse](https://github.com/ali0786mehdi/Algo-Infinity-Verse) and [AI-Agent-Automation](https://github.com/ali0786mehdi/ai-agent-automation) through open-source programs.

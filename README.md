@@ -1,25 +1,31 @@
 # Ali Mehdi Mirza
 
-I build backend systems and maintain OpenFlow, an open-source platform for campus placement preparation. I'm a third-year Computer Engineering student at Vidyalankar Institute of Technology, Mumbai, and I'm open to software engineering and applied ML internships in 2027.
+I maintain [OpenFlow](https://github.com/ali0786mehdi/OpenFlow) and build backend systems with TypeScript, Node.js and PostgreSQL. I’m a third-year Computer Engineering student at Vidyalankar Institute of Technology, Mumbai, looking for **2027 software engineering and applied ML internships**.
 
 [Portfolio](https://alimehdiport.netlify.app) · [LinkedIn](https://www.linkedin.com/in/ali-mehdi-mirza-2ba8a624b/) · [LeetCode](https://leetcode.com/u/Ali_mehdi_mirza/)
 
-## OpenFlow
+## Try a project in your browser
 
-Practise data structures and algorithms, aptitude, and computer science fundamentals. Try an eight-minute mock interview-prep quiz without signing in. As project admin for Winter of Code Social, I scope issues, onboard contributors and review pull requests.
+**[OpenFlow](https://github.com/ali0786mehdi/OpenFlow)** · [Take an eight-minute mock quiz](https://open-flow-sable.vercel.app/mock) or [solve a scheduling problem](https://open-flow-sable.vercel.app/practice/interview-room-bookings). You can practise without an account.
 
-[Try an eight-minute mock](https://open-flow-sable.vercel.app/mock) · [See the code](https://github.com/ali0786mehdi/OpenFlow) · [Contribute to OpenFlow](https://github.com/ali0786mehdi/OpenFlow/blob/main/CONTRIBUTING.md)
+**[System Design Lab](https://github.com/ali0786mehdi/system-design-lab)** · [Open the simulator](https://sd-labb.netlify.app/), switch off a server and watch where the next request goes. Then compare the behaviour with the Python and Flask implementation.
 
-## Backend projects
+## Explore the backend
 
-| Project | What to look at |
+| Project | What to try |
 | --- | --- |
-| [AuthForge](https://github.com/ali0786mehdi/Authforge) | TypeScript authentication service with rotating refresh tokens, organization roles and Redis-backed rate limits. [OpenAPI contract](https://github.com/ali0786mehdi/Authforge/blob/main/docs/openapi.json) |
-| [Nexora](https://github.com/ali0786mehdi/Nexora) | Real-time team chat with Socket.IO, public channels and private conversations. [Two-instance message delivery and recovery check](https://github.com/ali0786mehdi/Nexora/blob/main/test/operations/recovery.mjs) |
+| [AuthForge](https://github.com/ali0786mehdi/Authforge) | Trace sign-in and session renewal in the [OpenAPI contract](https://github.com/ali0786mehdi/Authforge/blob/main/docs/openapi.json). |
+| [Nexora](https://github.com/ali0786mehdi/Nexora) | See how the [two-server recovery test](https://github.com/ali0786mehdi/Nexora/blob/main/test/operations/recovery.mjs) checks chat delivery. |
+| [Snip](https://github.com/ali0786mehdi/Bitly) | Create a short link, follow it and inspect the click analytics. Compare the REST and GraphQL APIs. |
 
-## Applied machine learning
+## Machine learning
 
-- [Traffic forecasting under sensor failure](https://github.com/ali0786mehdi/robustness-in-spatio-temporal-gnn-traffic-forecasting) compares seven models across METR-LA and PEMS-BAY. [Read the published paper](https://doi.org/10.51244/IJRSI.2026.1307000373).
-- [Traffic signal control](https://github.com/ali0786mehdi/Intelligent-Traffic-Signal-Controller) compares a deep reinforcement learning controller with fixed-time and actuated baselines in SUMO. [Evaluation report](https://github.com/ali0786mehdi/Intelligent-Traffic-Signal-Controller/blob/main/REPORT.md).
+- **[What happens when traffic sensors fail?](https://github.com/ali0786mehdi/robustness-in-spatio-temporal-gnn-traffic-forecasting)** We compared seven forecasting models on METR-LA and PEMS-BAY. Under localised sensor failure, the LSTM was more stable than both graph models in our study. [Read the paper](https://doi.org/10.51244/IJRSI.2026.1307000373).
+- **[Can a traffic light learn when to switch?](https://github.com/ali0786mehdi/Intelligent-Traffic-Signal-Controller)** Compare a reinforcement learning controller with fixed-time and demand-actuated signals in the [SUMO evaluation report](https://github.com/ali0786mehdi/Intelligent-Traffic-Signal-Controller/blob/main/REPORT.md).
+- **[Train a small GPT on CPU](https://github.com/ali0786mehdi/neetcode-gpt)** · Fine-tune a PyTorch checkpoint on a second text and compare the next-character predictions.
 
-I also contributed to [Algo-Infinity-Verse](https://github.com/ali0786mehdi/Algo-Infinity-Verse) and [AI-Agent-Automation](https://github.com/ali0786mehdi/ai-agent-automation) through open-source programs.
+## Contribute to OpenFlow
+
+As project admin for Winter of Code Social, I scope issues and review pull requests. A good first contribution is a practice problem with a worked solution. [Find an unassigned issue](https://github.com/ali0786mehdi/OpenFlow/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee), comment with your approach and [follow the fork setup guide](https://github.com/ali0786mehdi/OpenFlow/blob/main/CONTRIBUTING.md).
+
+I also contributed to [Algo-Infinity-Verse](https://github.com/ali0786mehdi/Algo-Infinity-Verse) and [AI-Agent-Automation](https://github.com/ali0786mehdi/ai-agent-automation) through open-source programs. [Browse all public repositories](https://github.com/ali0786mehdi?tab=repositories).
